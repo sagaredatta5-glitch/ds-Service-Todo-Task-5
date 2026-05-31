@@ -1,0 +1,28 @@
+
+
+
+
+
+
+<div class="card mt-5 bg-info">
+    <div class="card-body">
+        <ul class="list-group">
+            <li class="list-group-item d-flex justify-content-between" *ngFor="let todo of todoarry">
+                <strong>{{todo.todoItem}}</strong>
+                <div>
+                     <button
+                     (click)="onedit(todo)"
+                     mat-mini-fab color="primary" class="mr-3">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button
+        (click)="onremove(todo.todoId)"
+        mat-mini-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button>
+                </div>
+
+            </li>
+        </ul>
+    </div>
+</div>
